@@ -1,0 +1,6 @@
+{
+  "name": "Ryze Telegram Bot — Must-Join Studio",
+  "description": "Complete Ryze Telegram Bot source code with mandatory Telegram channel & YouTube subscription verification (@itsmeratul, @allonebd, @itsmeratulfti), live channel config editor, and interactive gate simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
